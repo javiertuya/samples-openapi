@@ -15,9 +15,9 @@
 		<maven.compiler.target>17</maven.compiler.target>
 
 		<!--openapi client dependencies: spring resttemplate+jackson -->
-		<swagger-annotations-version>1.6.16</swagger-annotations-version>
+		<swagger-annotations-version>1.6.17</swagger-annotations-version>
 		
-		<spring-web-version>7.0.10</spring-web-version>
+		<spring-web-version>7.1.0</spring-web-version>
 		
 		<!--jackson 3 (grupo tools.jackson, requiere java 17), la api se genera con useJackson3.
 		    Las anotaciones son lo unico que sigue en com.fasterxml y con numeracion 2.x.
@@ -25,9 +25,9 @@
 		<jackson-version>2.21.3</jackson-version>
 		<jackson-databind-nullable-version>0.2.10</jackson-databind-nullable-version>
 		-->
-		<jackson-version>3.2.4</jackson-version>
+		<jackson-version>3.3.0</jackson-version>
 
-		<jackson-annotations-version>2.22</jackson-annotations-version>
+		<jackson-annotations-version>2.23</jackson-annotations-version>
 
 		<jakarta-annotation-version>3.0.0</jakarta-annotation-version>
 	</properties>
@@ -140,7 +140,7 @@
 		<dependency>
 			<groupId>ch.qos.logback</groupId>
 			<artifactId>logback-classic</artifactId>
-			<version>1.6.6</version>
+			<version>1.6.8</version>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
@@ -151,7 +151,7 @@
 			<plugin>
 				<groupId>org.openapitools</groupId>
 				<artifactId>openapi-generator-maven-plugin</artifactId>
-				<version>7.26.0</version>
+				<version>7.28.0</version>
 				<executions>
 					<execution>
 						<goals>

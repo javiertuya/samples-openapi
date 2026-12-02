@@ -27,9 +27,9 @@
 		<jackson-version>2.21.3</jackson-version>
 		<jackson-databind-nullable-version>0.2.10</jackson-databind-nullable-version>
 		-->
-		<jackson-version>3.2.4</jackson-version>
+		<jackson-version>3.3.0</jackson-version>
 
-		<jackson-annotations-version>2.22</jackson-annotations-version>
+		<jackson-annotations-version>2.23</jackson-annotations-version>
 
 		<jakarta-annotation-version>3.0.0</jakarta-annotation-version>
 	</properties>
@@ -152,7 +152,7 @@
 			<plugin>
 				<groupId>org.openapitools</groupId>
 				<artifactId>openapi-generator-maven-plugin</artifactId>
-				<version>7.26.0</version>
+				<version>7.28.0</version>
 				<executions>
 					<execution>
 						<goals>
